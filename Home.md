@@ -16,4 +16,4 @@ java -jar ysoserial-0.0.6-SNAPSHOT-all.jar CommonsCollections6 'touch /tmp/pwn.t
 - <https://s3.amazonaws.com/files.joaomatosf.com/slides/alligator_slides.pdf>
 - <https://jspin.re/jboss-eap-as-6-rce-a-little-bit-beyond-xac-xed/>
 
-这里参考了漏洞百出@520师傅的文章
+这里参考了漏洞百出`@520`师傅的文章
